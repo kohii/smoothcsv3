@@ -28,13 +28,14 @@ Just smooth CSV editing that works.
 ## Features
 
 - **Power Grid Editor**: Intuitive and performant editing with spreadsheet-like UI.
-- **Row/Column Tools**: Insert, delete, move, hide, dedupe.
+- **Row/Column Tools**: Insert, delete, duplicate, move, hide, dedupe.
 - **Fill Blanks Down & Blank Down**: Fill gaps from the value above, or collapse repeated values down to their first occurrence.
 - **Find & Replace**: Search and replace with regex support.
 - **Filtering**: SQL-style filters or a visual condition builder.
 - **Sorting**: Single or multi-column sorting by text, number, date, length.
+- **Regional Number and Date Formats**: Read numbers with a comma as the decimal separator, and dates in day/month order.
 - **Multi-Cell Edit**: Edit multiple cells simultaneously, similar to multi-cursor editing.
-- **SQL Console**: Run SELECT queries on CSV files.
+- **SQL Console**: Query CSV files with PostgreSQL-style SQL, and change documents with UPDATE, INSERT, and DELETE.
 - **CSV Compare**: Compare two CSV files and quickly spot differences.
 - **Header Tools**: Detect or set custom headers for structure.
 - **Text Transforms**: Instant casing, naming, and full-width/half-width conversions, plus whitespace trimming.
@@ -67,7 +68,7 @@ Just smooth CSV editing that works.
 - **Read-Only Mode**: Prevent accidental edits to important files.
 - **Transpose**: Swap rows and columns instantly.
 - **Auto-Refresh**: Automatically reload files when modified externally.
-- **Open Hyperlinks**: Open URLs in cells directly in your browser.
+- **Open Hyperlinks**: Open web, email, and phone links in cells directly.
 
 ## About This Repository
 
