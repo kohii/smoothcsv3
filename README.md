@@ -63,7 +63,7 @@ Just smooth CSV editing that works.
 - **File Format Presets & Rules**: Define custom file formats and rules for automatic application.
 - **Quick Filters & Sorting in Column Menu**: Quick access to column-specific actions.
 - **Keyboard Shortcuts Customization**: Fully customize keyboard shortcuts to match your workflow.
-- **Aggregation**: See summary statistics (Sum, Average, Min, Max, Count) for selected cells in the status bar, or add aggregate rows to the grid.
+- **Aggregation**: See summary statistics (Sum, Average, Min, Max, Count, Empty) for selected cells in the status bar, or add aggregate rows to the grid.
 - **Command Palette**: Quick access to all features.
 - **Read-Only Mode**: Prevent accidental edits to important files.
 - **Transpose**: Swap rows and columns instantly.
